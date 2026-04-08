@@ -226,6 +226,7 @@ English | [中文](README-zh.md)
 
 ### Machine Learning
 + [Amazon Machine Learning](https://aws.amazon.com/cn/documentation/machine-learning/) - Amazon Machine Learning makes it easy for developers to build smart applications, including applications for fraud detection, demand forecasting, targeted marketing, and click prediction.
++ [BenchGecko](https://benchgecko.ai/api/v1) - AI model benchmarks, pricing, and comparisons for 414+ models across 55 providers and 40 benchmarks. Free tier available, no auth required.
 + [BigML](https://bigml.com/api) - The BigML platform features anomaly detection, cluster analysis, SunBurst visualization for decision trees, text analysis, and more.
 + [Diffbot](https://www.diffbot.com/dev/docs/) - The Diffbot platform utilizes a combination of AI, computer vision, machine learning, and natural language processing to automatically extract data from web pages such as text, images, video, product information, and comments.
 + [Google Cloud Prediction](https://cloud.google.com/prediction/docs/) - Google Cloud Prediction API provides a RESTful API to build Machine Learning models. Prediction's cloud-based machine learning tools can help analyze your data to add various features to your applications, such as customer sentiment analysis, spam detection, recommendation systems, and more.
